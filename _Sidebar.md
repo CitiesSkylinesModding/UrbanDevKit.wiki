@@ -6,6 +6,6 @@
 
 None. For now!
 
-### JS/.NET Features
+### .NET+JS Features
 
 - [Cooperative Preloading](Cooperative-Preloading)
