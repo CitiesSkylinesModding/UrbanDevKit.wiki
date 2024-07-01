@@ -17,3 +17,4 @@ None. For now!
 ## Contributing
 
 - [Installing & Building UrbanDevKit](Installing-&-Building-UrbanDevKit)
+- [Publishing Packages](Publishing-Packages)
