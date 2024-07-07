@@ -27,6 +27,7 @@ Commits must follow the [Conventional Commits](https://www.conventionalcommits.o
 specifically the Angular one.
 
 Scope can be one or more of the following:
+- `deps`: for changes in the dependencies consumed by the SDKs;
 - `jsdk`: for changes in UrbanDevKit's UI libraries;
 - `netdk`: for changes in UrbanDevKit's .NET libraries;
 - `utils`: specific scope for changes in the libraries;
