@@ -32,4 +32,5 @@ Scope can be one or more of the following:
 - `netdk`: for changes in UrbanDevKit's .NET libraries;
 - `utils`: specific scope for changes in the libraries;
 - `testmod`: for changes in the test mods (don't forget there is also the `test()` commit type);
+- `cooperative-preloading`: for changes in Cooperative Preloading feature;
 - Propose new scopes if needed!
