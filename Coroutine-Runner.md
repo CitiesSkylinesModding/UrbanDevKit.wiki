@@ -8,7 +8,7 @@ A simple helper class to run Unity coroutines from anywhere and convert them to 
 
 ## Usage
 
-### Run Coroutines
+### Run Coroutine From Anywhere
 
 As you may know, Unity only allows to start coroutines from `MonoBehaviour` classes.<br>
 This is a bit annoying with DOTS are we are typically *not* using `MonoBehaviour`s, but we do often need to work with coroutines.
