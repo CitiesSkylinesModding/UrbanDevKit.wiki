@@ -30,6 +30,8 @@ CoroutineRunner.Stop(coroutine);
 
 The extension method `CoroutineRunner.RunAsTask(IEnumerator, CancellationToken?)` allows you to easily wrap a coroutine in a Task, which is generally easier to use especially in already [TAP](https://learn.microsoft.com/en-us/dotnet/standard/asynchronous-programming-patterns/task-based-asynchronous-pattern-tap)-based code.
 
+Wrapping a coroutine yourself can be clunky and error prone (error handling, return, cancellation...), that's why UDK also exposes a shortcut for that.
+
 ```cs
 using UrbanDevKit.Utils;
 
