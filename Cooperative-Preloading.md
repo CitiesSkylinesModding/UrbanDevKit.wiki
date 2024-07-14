@@ -1,6 +1,6 @@
 > Created by: @toverux<br>
 > Authors: @toverux<br>
-> SDKs needed: UI SDK (npm) and .NET SDK (NuGet)
+> **SDKs needed: UI (npm) and .NET (NuGet)**
 
 ## Overview
 
