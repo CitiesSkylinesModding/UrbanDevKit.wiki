@@ -8,7 +8,7 @@
 
 ### UI-only Features
 
-- [`cs2/*` Types as a Dependency](https://github.com/CitiesSkylinesModding/UrbanDevKit/wiki/CS2-UI-Types-as-a-Dependency)
+- [`cs2/*` Types as a Dependency](CS2-UI-Types-as-a-Dependency)
 
 ### .NET+UI Features
 
