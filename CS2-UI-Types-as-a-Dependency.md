@@ -1,5 +1,6 @@
 > Created by: @toverux<br>
-> Authors: @toverux
+> Authors: @toverux<br>
+> SDKs needed: UI SDK (npm)
 
 ## Overview
 
