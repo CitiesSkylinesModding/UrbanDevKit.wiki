@@ -1,5 +1,6 @@
 > Created by: @toverux<br>
-> Authors: @toverux
+> Authors: @toverux<br>
+> SDKs needed: UI SDK (npm) and .NET SDK (NuGet)
 
 ## Overview
 
@@ -28,15 +29,7 @@ What it does not do:
 
 ## Installation
 
-This feature requires the [CitiesSkylinesModding.UrbanDevKit](https://www.nuget.org/packages/CitiesSkylinesModding.UrbanDevKit) NuGet package and the [@csmodding/urbandevkit](https://www.npmjs.com/package/@csmodding/urbandevkit) npm package.
-
-```
-$ dotnet add package CitiesSkylinesModding.UrbanDevKit // or via your IDE's NuGet client
-$ cd YourUIModFolder
-$ npm i @csmodding/urbandevkit
-```
-
-You need to register the feature in your UI mod (you'll have to create one just for that if you don't have a UI mod):
+On the UI side, you will need to register the feature (you'll have to create one just for that if you don't have a UI mod). This will bundle the code necessary to disable buttons, display spinner and warning icons.
 
 ```ts
 import { cooperativePreloading } from '@csmodding/urbandevkit';
@@ -48,6 +41,8 @@ const register: ModRegistrar = moduleRegistry => {
 
 export default register;
 ```
+
+You might wonder: in case multiple mods use the Cooperative Preloading feature, the mod embedding the latest version of the feature wins the registration process, making `cooperativePreloading.register()` a no-op for older versions.
 
 You're all set up to add your preloading logic!
 
