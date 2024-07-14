@@ -24,3 +24,9 @@ UrbanDevKit conveniently bundles this folder, untouched, in its npm distribution
    ``` 
    You might have to adjust the relative path to node_modules according to your project structure.
 3. Try to compile your UI mod, you should be good!
+
+## Un-Setup
+
+If at any point, you wanna go back and retrieve an up-to-date version of the types folder, you can:
+ - Run `npx create-csii-ui-mod update`
+ - Retrieve a copy here: https://github.com/CitiesSkylinesModding/StockModTemplatesDiffer/tree/main/ui/types
