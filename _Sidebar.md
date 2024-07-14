@@ -8,7 +8,7 @@
 
 ### UI-only Features
 
-- [`cs2/*` Types as a Dependency](CS2-UI-Types-as-a-Dependency)
+- [`cs2/*` Types as a Dependency](CS2-UI-Types-as-a-Dependency) Get rid of that `types/` folder from your codebase.
 
 ### .NET+UI Features
 
