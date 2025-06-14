@@ -12,7 +12,7 @@
 
 ### .NET+UI Features
 
-- [Cooperative Preloading](Cooperative-Preloading) Prevent the user to load a game while mods are preloading
+- ~~[Cooperative Preloading](Cooperative-Preloading) Prevent the user to load a game while mods are preloading~~ (removed)
 
 ## Contributing
 
